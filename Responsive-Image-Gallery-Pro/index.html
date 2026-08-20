@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================
+         META TAGS
+    ========================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Responsive Image Gallery built using HTML, CSS and JavaScript">
+
+    <title>Responsive Image Gallery Pro</title>
+
+    <!-- =========================
+         GOOGLE FONT
+    ========================== -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- =========================
+         FONT AWESOME
+    ========================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- =========================
+         CSS
+    ========================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         BACKGROUND
+    ========================== -->
+
+    <div class="background">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <h1>
+
+                <i class="fa-regular fa-image"></i>
+
+                Responsive Image Gallery
+
+            </h1>
+
+            <p>
+
+                Explore beautiful collections from Nature,
+                Cities, Animals and Travel.
+
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- =========================
+         SEARCH SECTION
+    ========================== -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search images...">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FILTER BUTTONS
+    ========================== -->
+
+    <section class="filter-section">
+
+        <div class="container filter-buttons">
+
+            <button
+                class="filter-btn active"
+                data-filter="all">
+
+                All
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="nature">
+
+                🌿 Nature
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="city">
+
+                🏙 City
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="animals">
+
+                🦁 Animals
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="travel">
+
+                ✈ Travel
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         GALLERY
+    ========================== -->
+
+    <main>
+
+        <section
+            class="gallery container"
+            id="gallery">
+
+            <!-- =========================
+                 NATURE
+            ========================== -->
+
+            <div
+                class="gallery-item nature"
+                data-title="Green Forest">
+
+                <img
+                    src="assets/images/nature/nature1.jpg"
+                    alt="Green Forest"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Green Forest</h3>
+
+                    <span>Nature</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item nature"
+                data-title="Mountain View">
+
+                <img
+                    src="assets/images/nature/nature2.jpg"
+                    alt="Mountain View"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Mountain View</h3>
+
+                    <span>Nature</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item nature"
+                data-title="Beautiful Waterfall">
+
+                <img
+                    src="assets/images/nature/nature3.jpg"
+                    alt="Waterfall"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Beautiful Waterfall</h3>
+
+                    <span>Nature</span>
+
+                </div>
+
+            </div>
+
+            <!-- =========================
+                 CITY
+            ========================== -->
+
+            <div
+                class="gallery-item city"
+                data-title="Night Skyline">
+
+                <img
+                    src="assets/images/city/city1.jpg"
+                    alt="Night Skyline"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Night Skyline</h3>
+
+                    <span>City</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item city"
+                data-title="Modern Bridge">
+
+                <img
+                    src="assets/images/city/city2.jpg"
+                    alt="Modern Bridge"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Modern Bridge</h3>
+
+                    <span>City</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item city"
+                data-title="Downtown Street">
+
+                <img
+                    src="assets/images/city/city3.jpg"
+                    alt="Downtown Street"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Downtown Street</h3>
+
+                    <span>City</span>
+
+                </div>
+
+            </div>
+                        <!-- =========================
+                 ANIMALS
+            ========================== -->
+
+            <div
+                class="gallery-item animals"
+                data-title="Majestic Lion">
+
+                <img
+                    src="assets/images/animals/animal1.jpg"
+                    alt="Majestic Lion"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Majestic Lion</h3>
+
+                    <span>Animals</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item animals"
+                data-title="Wild Elephant">
+
+                <img
+                    src="assets/images/animals/animal2.jpg"
+                    alt="Wild Elephant"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Wild Elephant</h3>
+
+                    <span>Animals</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item animals"
+                data-title="Flying Eagle">
+
+                <img
+                    src="assets/images/animals/animal3.jpg"
+                    alt="Flying Eagle"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Flying Eagle</h3>
+
+                    <span>Animals</span>
+
+                </div>
+
+            </div>
+
+            <!-- =========================
+                 TRAVEL
+            ========================== -->
+
+            <div
+                class="gallery-item travel"
+                data-title="Sunny Beach">
+
+                <img
+                    src="assets/images/travel/travel1.jpg"
+                    alt="Sunny Beach"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Sunny Beach</h3>
+
+                    <span>Travel</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item travel"
+                data-title="Camping Adventure">
+
+                <img
+                    src="assets/images/travel/travel2.jpg"
+                    alt="Camping Adventure"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Camping Adventure</h3>
+
+                    <span>Travel</span>
+
+                </div>
+
+            </div>
+
+            <div
+                class="gallery-item travel"
+                data-title="Golden Desert">
+
+                <img
+                    src="assets/images/travel/travel3.jpg"
+                    alt="Golden Desert"
+                    loading="lazy">
+
+                <div class="overlay">
+
+                    <h3>Golden Desert</h3>
+
+                    <span>Travel</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =========================
+         LIGHTBOX
+    ========================== -->
+
+    <div
+        class="lightbox"
+        id="lightbox">
+
+        <span
+            class="close-btn"
+            id="closeBtn">
+
+            &times;
+
+        </span>
+
+        <button
+            class="nav-btn prev-btn"
+            id="prevBtn">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt="Gallery Image">
+
+            <div class="lightbox-info">
+
+                <h2 id="image-title"></h2>
+
+                <p id="image-category"></p>
+
+                <span id="image-count"></span>
+
+            </div>
+
+        </div>
+
+        <button
+            class="nav-btn next-btn"
+            id="nextBtn">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </div>
+
+    <!-- =========================
+         SCROLL TO TOP
+    ========================== -->
+
+    <button
+        id="scrollTop"
+        title="Back to Top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+
+                Responsive Image Gallery Pro
+
+            </h3>
+
+            <p>
+
+                Built with ❤️ using HTML, CSS & JavaScript
+
+            </p>
+
+            <p>
+
+                © 2026 All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
