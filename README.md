@@ -10,9 +10,7 @@ A collection of projects completed as part of my **CodeAlpha Internship**.
 
 A futuristic and responsive personal portfolio website designed to showcase my skills, projects and interests in Artificial Intelligence and Machine Learning.
 
-**Technonow **
-
-**logies:**
+**Technologies:**
 
 * HTML5
 * CSS3
